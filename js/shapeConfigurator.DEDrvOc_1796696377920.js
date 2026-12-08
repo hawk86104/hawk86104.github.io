@@ -1,0 +1,1 @@
+import{_sfc_main$14 as o}from"./index.vue_vue_type_script_setup_true_lang.DCSUFvu-1796696377920.js";import{_export_sfc as a}from"./index.Cg8Q3M7d1796696377920.js";const c=a(o,[["__scopeId","data-v-abbf0cc1"]]);export{c as shapeConfigurator};

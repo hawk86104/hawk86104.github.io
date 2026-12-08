@@ -1,0 +1,1 @@
+import{importShared as o}from"./3d-tiles-renderer.BV3iLwQJ1796696377920.js";import{FloorplanStudio as e}from"./FloorplanStudio.Dlubi_lL1796696377920.js";const{openBlock:r,createBlock:t}=await o("vue"),i={__name:"index",setup(c){return(a,n)=>(r(),t(e))}};export{i as default};
