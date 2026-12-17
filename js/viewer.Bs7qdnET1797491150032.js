@@ -1,0 +1,1 @@
+import{importShared as e}from"./3d-tiles-renderer.DFN22eO91797491150032.js";import{FloorplanStudio as o}from"./FloorplanStudio.CGyf25zW1797491150032.js";const{openBlock:r,createBlock:t}=await e("vue"),i={__name:"viewer",setup(a){return(c,n)=>(r(),t(o,{presentation:""}))}};export{i as default};
